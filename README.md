@@ -17,3 +17,6 @@ links, and counts unique project IDs. It makes read-only requests and does not
 save project data or credentials. The total reflects what your account can see
 through Project Online's reporting API; permissions, reporting delays, and
 projects changing during the run can affect the result.
+
+For timesheet actuals and console-app authentication considerations, see
+[Querying Project Online timesheet data](./TIME-ENTRIES.md).
