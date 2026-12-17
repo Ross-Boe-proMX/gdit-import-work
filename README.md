@@ -20,3 +20,13 @@ projects changing during the run can affect the result.
 
 For timesheet actuals and console-app authentication considerations, see
 [Querying Project Online timesheet data](./TIME-ENTRIES.md).
+
+## Development Dataverse metadata
+
+The development environment's entity metadata query is:
+
+<https://orgfb5f85e8.crm9.dynamics.com/api/data/v9.2/EntityDefinitions>
+
+The local [dataversemetadata.json](./dataversemetadata.json) contains a saved
+response from this query. This is Dataverse metadata, separate from the Project
+Online `ProjectData` reporting metadata.
