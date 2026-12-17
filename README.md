@@ -20,6 +20,8 @@ projects changing during the run can affect the result.
 
 For timesheet actuals and console-app authentication considerations, see
 [Querying Project Online timesheet data](./TIME-ENTRIES.md).
+For the first-pass source-to-target mapping, see
+[Time-entry mapping](./TIME-ENTRY-MAPPING.md).
 
 ## Development Dataverse metadata
 

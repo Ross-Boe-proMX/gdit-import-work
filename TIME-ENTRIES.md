@@ -28,7 +28,10 @@ These are described in a [Project Online community discussion](https://techcommu
 Inspect the live reporting metadata at
 `https://emedny.sharepoint.com/sites/pwa/_api/ProjectData/$metadata` for the
 actual entity sets, properties, types, and relationships. The repository's
-`metadata.xml` is not a substitute for confirming the ProjectData metadata.
+`metadata.xml` includes ProjectServer REST timesheet entities, but is not a
+substitute for confirming the separate ProjectData reporting metadata. See the
+[first-pass time-entry mapping](./TIME-ENTRY-MAPPING.md) for those source
+entities and their candidate Project Operations targets.
 
 ## Example query
 
